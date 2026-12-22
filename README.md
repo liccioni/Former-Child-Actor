@@ -5,7 +5,7 @@ that communicate through messages — starting as a single-process library, with
 into a distributed runtime later without changing the application's programming model.
 
 This repository is in **M6 (Death Watch & Persistence)**. See
-[`docs/architecture.md`](docs/architecture.md) for the full roadmap and design philosophy.
+[`docs/architecture.md`](docs/architecture.md) for the design philosophy and [`docs/roadmap.md`](docs/roadmap.md) for the full roadmap.
 
 ## Requirements
 

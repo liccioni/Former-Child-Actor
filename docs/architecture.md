@@ -224,7 +224,6 @@ delivery mechanism and the actor-id-reuse hazard `watch`/`unwatch` guard against
 
 ## Roadmap
 
-See the milestone table and dependency graph in the original design document
-(`docs/decisions/` for individual decisions, and the project tracker for the full task list).
-The short version: correct local semantics → efficient local runtime → reliable lifecycle →
+See [`roadmap.md`](roadmap.md) for every milestone and task in order (and `docs/decisions/` for
+individual decisions). The short version: correct local semantics → efficient local runtime → reliable lifecycle →
 persistence → transport → remote actors → cluster → production hardening → ecosystem.
